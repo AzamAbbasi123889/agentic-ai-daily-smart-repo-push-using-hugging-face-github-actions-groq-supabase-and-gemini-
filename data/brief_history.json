@@ -933,5 +933,33 @@
       "model": "openai/gpt-oss-120b:fastest",
       "reason": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-6b001f80-52cf093b31c9ee755cfdb8ae;d76e9697-f138-496f-bf89-4a3f8e82074d)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nPurchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get monthly included credits."
     }
+  },
+  {
+    "slug": "curriculum-gap-navigator",
+    "title": "Curriculum Gap Navigator",
+    "category": "LangChain, LangGraph and CrewAI",
+    "summary": "An agentic web service that ingests a course syllabus and a student’s known topics, builds a concept graph, identifies prerequisite gaps, and generates a personalized study plan with open‑access resources. Combines LangChain for document parsing, LangGraph for workflow orchestration, and CrewAI for coordinated agents.",
+    "tech_stack": [
+      "Python – core language for rapid prototyping",
+      "FastAPI – lightweight, async REST layer",
+      "LangChain – PDF loading, chunking, and embedding with Sentence‑Transformers",
+      "LangGraph – declarative workflow graph for orchestrating multi‑agent steps",
+      "CrewAI – defines specialized agents (Parser, Profile, Gap, Planner) and their collaboration",
+      "PostgreSQL + pgvector – persistent metadata and dense vector store",
+      "Neo4j – concept graph with relationships (prerequisite, related)",
+      "Docker – reproducible containerization",
+      "GitHub Actions – CI/CD pipeline with linting and tests",
+      "OpenTelemetry – tracing of agent calls for observability"
+    ],
+    "created_at": "2026-11-23T11:08:04.737623+00:00",
+    "status": "planned",
+    "brief_path": "daily_briefs/2026-11-23-curriculum-gap-navigator.md",
+    "ai_provider": "Groq / openai/gpt-oss-120b",
+    "optimizer": {
+      "enabled": true,
+      "status": "failed_keep_original",
+      "model": "openai/gpt-oss-120b:fastest",
+      "reason": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-6b041e8a-66f76eb13da3b69f6e44d799;57ba6533-8429-4dec-8b20-cacac432e859)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nPurchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get monthly included credits."
+    }
   }
 ]
