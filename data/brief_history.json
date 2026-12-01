@@ -989,5 +989,35 @@
       "model": "openai/gpt-oss-120b:fastest",
       "reason": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-6b0ab15d-71ce8bc45f1a00940d137366;e038a6ee-4ff0-44ba-b0bf-aa20620f23af)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nPurchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get monthly included credits."
     }
+  },
+  {
+    "slug": "dynamic-retail-staffing-forecast",
+    "title": "Dynamic Retail Store Staffing Forecast Assistant",
+    "category": "Applied ML and Forecasting",
+    "summary": "An end‑to‑end web service that predicts hourly foot‑traffic for retail locations by fusing historical sales, weather, and local event data, then translates the forecast into actionable staffing recommendations. The MVP runs locally with synthetic data, offers a FastAPI forecast endpoint, and a minimal React dashboard for store managers.",
+    "tech_stack": [
+      "Python – primary language for data pipelines and modeling",
+      "FastAPI – lightweight, async API serving forecasts",
+      "PostgreSQL + pgvector – relational store with vector index for event embeddings",
+      "Redis – cache recent forecasts for low latency",
+      "Prophet (statsmodels) – captures strong weekly/annual seasonality",
+      "LightGBM – learns impact of weather and local events",
+      "scikit‑learn – preprocessing and evaluation utilities",
+      "DVC – data versioning for reproducible experiments",
+      "Docker – containerize all services",
+      "GitHub Actions – CI/CD pipeline with linting, testing, and Docker image build",
+      "OpenTelemetry – basic tracing of request latency",
+      "React (Create‑React‑App) – simple dashboard UI"
+    ],
+    "created_at": "2026-12-01T19:49:52.553835+00:00",
+    "status": "planned",
+    "brief_path": "daily_briefs/2026-12-02-dynamic-retail-staffing-forecast.md",
+    "ai_provider": "Groq / openai/gpt-oss-120b",
+    "optimizer": {
+      "enabled": true,
+      "status": "failed_keep_original",
+      "model": "openai/gpt-oss-120b:fastest",
+      "reason": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-6b0f24da-39a4fedf505f02e06b20e917;dcfdabd7-4eb3-4f81-af80-3562de71ef61)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nPurchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get monthly included credits."
+    }
   }
 ]
