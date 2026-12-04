@@ -1047,5 +1047,30 @@
       "model": "openai/gpt-oss-120b:fastest",
       "reason": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-6b10bed7-1c4d7fd6763b26fc0cdad855;3bd310af-5a6e-4757-a630-302820315f0e)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nPurchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get monthly included credits."
     }
+  },
+  {
+    "slug": "steersense-latent-activation-steering-studio",
+    "title": "SteerSense: Latent Activation Steering and Residual Intervention Studio for Transformer Language Models",
+    "category": "Transformers and NLP",
+    "summary": "SteerSense is an interpretable NLP experimentation engine and runtime inference proxy that extracts concept steering vectors from contrastive prompt pairs and intervenes directly into Transformer residual stream activations without updating model weights. It enables engineers to systematically evaluate, calibrate, and modulate generative behavior (e.g., formality, factual certainty, reasoning verbosity, and safety guardrails) while monitoring perplexity trade-offs and semantic drift in real time.",
+    "tech_stack": [
+      "Python 3.11 for core pipeline and algorithmic execution",
+      "PyTorch 2.3+ for tensor manipulations and forward hook lifecycle management",
+      "Hugging Face Transformers & Accelerate for open-weight causal LM execution (e.g., Qwen-2.5-1.5B/3B, SmolLM2, or Gemma-2-2B)",
+      "Sentence-Transformers (all-MiniLM-L6-v2) for evaluating semantic drift between steered and unsteered responses",
+      "FastAPI for high-throughput inference proxy and vector extraction endpoints",
+      "PostgreSQL with pgvector for persisting extracted steering vectors, experiment runs, and validation metrics",
+      "Docker & Docker Compose for reproducible local deployment across CPU and CUDA environments"
+    ],
+    "created_at": "2026-12-04T03:36:56.455492+00:00",
+    "status": "planned",
+    "brief_path": "daily_briefs/2026-12-04-steersense-latent-activation-steering-studio.md",
+    "ai_provider": "Gemini fallback / gemini-3.8-flash",
+    "optimizer": {
+      "enabled": true,
+      "status": "failed_keep_original",
+      "model": "openai/gpt-oss-120b:fastest",
+      "reason": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-6b1234bf-6755e4884df0d44d35d8a152;1df26115-74d9-4f23-b3c1-3aa6322bba7f)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nPurchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get monthly included credits."
+    }
   }
 ]
