@@ -1072,5 +1072,32 @@
       "model": "openai/gpt-oss-120b:fastest",
       "reason": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-6b1234bf-6755e4884df0d44d35d8a152;1df26115-74d9-4f23-b3c1-3aa6322bba7f)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nPurchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get monthly included credits."
     }
+  },
+  {
+    "slug": "contextual-code-impact-analyzer",
+    "title": "Contextual Code Impact Analyzer",
+    "category": "AI Developer Tools and Code Intelligence",
+    "summary": "A privacy‑first web service that ingests a git diff, builds a lightweight code‑entity graph, and uses LLM reasoning to predict the most likely impacted modules, tests, and potential bugs, helping developers prioritize code reviews.",
+    "tech_stack": [
+      "FastAPI (lightweight API layer)",
+      "LangChain (LLM orchestration)",
+      "OpenAI GPT‑4o (or local Llama via Ollama) for reasoning",
+      "Neo4j (code‑entity graph)",
+      "PostgreSQL + pgvector (store metadata and code embeddings)",
+      "GitPython (repo parsing)",
+      "Docker (containerization)",
+      "GitHub Actions (CI/CD)",
+      "OpenTelemetry (observability)"
+    ],
+    "created_at": "2026-12-06T10:48:16.491649+00:00",
+    "status": "planned",
+    "brief_path": "daily_briefs/2026-12-06-contextual-code-impact-analyzer.md",
+    "ai_provider": "Groq / openai/gpt-oss-120b",
+    "optimizer": {
+      "enabled": true,
+      "status": "failed_keep_original",
+      "model": "openai/gpt-oss-120b:fastest",
+      "reason": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-6b153cf9-3f5f48526932556e28df9b82;5efe90a8-62fa-4ac9-8b54-5ac15e0fb4aa)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nPurchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get monthly included credits."
+    }
   }
 ]
