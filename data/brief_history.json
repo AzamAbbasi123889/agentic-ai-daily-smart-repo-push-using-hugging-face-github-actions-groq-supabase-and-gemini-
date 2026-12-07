@@ -1099,5 +1099,31 @@
       "model": "openai/gpt-oss-120b:fastest",
       "reason": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-6b153cf9-3f5f48526932556e28df9b82;5efe90a8-62fa-4ac9-8b54-5ac15e0fb4aa)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nPurchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get monthly included credits."
     }
+  },
+  {
+    "slug": "canaryguard-automated-canary-deployment-model-drift-monitoring",
+    "title": "CanaryGuard: Automated Canary Deployment & Model Drift Monitoring Platform",
+    "category": "MLOps and Model Monitoring",
+    "summary": "A privacy‑first SaaS that ingests production predictions, runs statistical and embedding‑based drift detection, visualizes metrics, and automatically triggers canary rollbacks with AI‑generated remediation suggestions.",
+    "tech_stack": [
+      "FastAPI (lightweight async API)",
+      "PostgreSQL with pgvector (store embeddings & metrics)",
+      "Redis (real‑time queue & cache)",
+      "Docker & Docker‑Compose (reproducible dev/prod)",
+      "GitHub Actions (CI/CD)",
+      "React + Chart.js (interactive dashboard)",
+      "LangChain (LLM‑driven remediation suggestions)",
+      "MLflow (model versioning)"
+    ],
+    "created_at": "2026-12-07T11:59:08.658452+00:00",
+    "status": "planned",
+    "brief_path": "daily_briefs/2026-12-07-canaryguard-automated-canary-deployment-model-drift-monitoring.md",
+    "ai_provider": "Groq / openai/gpt-oss-120b",
+    "optimizer": {
+      "enabled": true,
+      "status": "failed_keep_original",
+      "model": "openai/gpt-oss-120b:fastest",
+      "reason": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-6b169f86-0678a8f30712a04175b711fd;abbc8e76-f5b2-4a24-97a9-f637b2a06619)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nPurchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get monthly included credits."
+    }
   }
 ]
