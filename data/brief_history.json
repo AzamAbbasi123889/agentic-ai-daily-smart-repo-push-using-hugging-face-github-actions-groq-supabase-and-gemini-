@@ -1125,5 +1125,31 @@
       "model": "openai/gpt-oss-120b:fastest",
       "reason": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-6b169f86-0678a8f30712a04175b711fd;abbc8e76-f5b2-4a24-97a9-f637b2a06619)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nPurchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get monthly included credits."
     }
+  },
+  {
+    "slug": "faultgraph-rag-incident-causal-retrieval",
+    "title": "FaultGraph-RAG: Causal Knowledge Graph-Augmented Retrieval for Cloud Incident Postmortems and Outage Triage",
+    "category": "Advanced RAG and GraphRAG",
+    "summary": "FaultGraph-RAG is a hybrid retrieval engine that transforms unstructured engineering postmortems into a causal dependency graph to diagnose distributed system outages. It combines vector similarity over incident narratives with Personalized PageRank graph traversals across service failure topologies to retrieve multi-hop root causes and actionable mitigation playbooks.",
+    "tech_stack": [
+      "Python 3.11 for primary service orchestration and asynchronous pipelines",
+      "FastAPI for asynchronous, high-throughput REST API serving",
+      "Neo4j (Community Edition) for property graph storage and Cypher causal graph querying",
+      "pgvector with PostgreSQL 16 for dense semantic chunk embedding storage and metadata indexing",
+      "FastEmbed / BAAI/bge-small-en-v1.5 for local, low-latency dense vector embeddings",
+      "NetworkX for running in-memory Personalized PageRank (PPR) and community subgraph pruning",
+      "Pydantic v2 for deterministic data contracts, incident schema validation, and structured LLM extraction",
+      "Docker Compose for reproducible local orchestration of Neo4j, PostgreSQL/pgvector, and the API engine"
+    ],
+    "created_at": "2026-12-09T15:29:27.311393+00:00",
+    "status": "planned",
+    "brief_path": "daily_briefs/2026-12-09-faultgraph-rag-incident-causal-retrieval.md",
+    "ai_provider": "Gemini fallback / gemini-3.8-flash",
+    "optimizer": {
+      "enabled": true,
+      "status": "failed_keep_original",
+      "model": "openai/gpt-oss-120b:fastest",
+      "reason": "Client error '402 Payment Required' for url 'https://router.huggingface.co/v1/chat/completions' (Request ID: Root=1-6b19734b-306ff5fd7e2397f44b0a0ea0;4e9c21ad-ccee-4170-bfdf-32e1cf0cee71)\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402\n\nPurchase pre-paid credits to continue using Inference Providers. Alternatively, subscribe to PRO to get monthly included credits."
+    }
   }
 ]
